@@ -270,46 +270,61 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "beans": [
       {
         "name": "Midtown Espresso",
-        "notes": "Vice City Bean's signature seasonal espresso, a blend of washed and natural coffees from Colombia and Ethiopia tasting of chocolate, berries and caramel.",
         "roastLevel": "medium",
-        "origin": "Colombia & Ethiopia (blend)",
+        "notes": "Chocolate, Caramel, Berries.",
+        "origin": "Blend",
         "kind": "espresso"
       },
       {
+        "name": "Daybreak Blend",
+        "notes": "House blend sold alongside Midtown Espresso ($20); tasting notes not listed on indexed pages.",
+        "kind": "blend"
+      },
+      {
+        "name": "50-50 Half/Caf",
+        "notes": "Marzipan, hazelnut, citrus.",
+        "kind": "other"
+      },
+      {
+        "name": "Deco Decaf",
+        "notes": "Rounded chocolate with subtle hints of fruit and nuts.",
+        "kind": "decaf"
+      },
+      {
         "name": "Ethiopia Sidama",
-        "notes": "Light-roast heirloom from smallholders around the Worku wash station in the eastern tip of Sidama, with lychee, pomegranate, brown spice, chocolate, cane sugar and hibiscus.",
         "roastLevel": "light",
+        "notes": "Lychee, Pomegranate, Brown Spice, Chocolate, Cane Sugar, Hibiscus.",
         "origin": "Sidama, Ethiopia",
         "kind": "single-origin"
       },
       {
         "name": "Mehbuba Guji Uraga Haro",
-        "notes": "Single-origin from Mehbuba Seid's farm in Guji Uraga, showing black currant, berry, apple, chocolate and tangerine with a clean, sweet black-tea finish.",
+        "notes": "Black currant, berry, apple, chocolate, tangerine with a clean, sweet, black tea and pleasant acidity aftertaste.",
         "origin": "Guji Uraga (Haro Adam), Ethiopia",
         "kind": "single-origin"
       },
       {
-        "name": "El Mirador Pink Bourbon Washed",
-        "notes": "Washed Pink Bourbon grown by Yessica & Diego Parra at El Mirador (1,750 masl), balanced and sweet with floral, creamy, agave and cacao notes.",
-        "origin": "El Mirador, Pitalito, Huila, Colombia",
-        "kind": "single-origin"
-      },
-      {
-        "name": "El Mirador Pink Bourbon Natural",
-        "notes": "Natural-processed Pink Bourbon from Yessica & Diego Parra at El Mirador, fruit-forward with grape, blueberry and chocolate.",
-        "origin": "El Mirador, Pitalito, Huila, Colombia",
+        "name": "Ramirez Estate Single Origin",
+        "notes": "Cacao, Dried Strawberry, Amaretto.",
+        "origin": "Ramirez Estate",
         "kind": "single-origin"
       },
       {
         "name": "Yemen Sharqi Haraz Anaerobic Natural",
-        "notes": "High-intervention anaerobic natural microlot of heirloom Yemeni varieties from the Sharqi Haraz Cooperative, layered with fudge, cola, fig, pomegranate and pink Starburst.",
+        "notes": "Pomegranate, Fig, Cocoa Nib.",
         "origin": "Haraz, Yemen",
         "kind": "single-origin"
       },
       {
-        "name": "Kungahara",
-        "notes": "Washed Bourbon from the Kungahara women's group at the Bwishaza Cooperative, with chocolate, raisin, cherry and lemon.",
-        "origin": "Rutsiro District, Rwanda",
+        "name": "Finca El Centro de Brumas del Zurquí",
+        "notes": "Blueberry, Fig, Raspberry, Star Fruit, Dark Chocolate, Cane Sugar, Citrus.",
+        "origin": "Zurquí, Costa Rica",
+        "kind": "single-origin"
+      },
+      {
+        "name": "BLACK & WHITE: Oscar Hernandez - Grand Reserve DRD",
+        "notes": "Complex florals and vibrant acidity with stone fruit like peaches and tropical pineapple, finishing long and tea-like with oolong.",
+        "origin": "Bruselas, Huila, Colombia (Geisha, Cold Room Natural, 1750 masl; roasted by Black & White Coffee Roasters)",
         "kind": "single-origin"
       }
     ],
@@ -551,6 +566,117 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
       }
     ],
     "offers": ""
+  },
+  {
+    "name": "Great Circle Coffee",
+    "city": "Miami",
+    "region": "miami",
+    "website": "https://www.greatcirclecoffee.com",
+    "summary": "Small-batch specialty roaster in Miami's Little Haiti founded by Guatemala-native Sergio Boppel (established 2015), drawing on four generations of family coffee-growing knowledge and roasting single-origin and organic coffees on a low-emission Loring roaster.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "El Injerto Washed Gesha",
+        "notes": "Sweet maple syrup, lavender, peach and a long lasting aftertaste of ripe fruit",
+        "origin": "Guatemala",
+        "kind": "single-origin"
+      },
+      {
+        "name": "GC Heart Organic Espresso",
+        "notes": "Silky bodied, deep chocolate and toasted caramel notes with a hint of spice",
+        "kind": "espresso"
+      },
+      {
+        "name": "Halo Organic Decaf",
+        "notes": "Sweet and balanced, with notes of chocolate, citrus and molasses",
+        "kind": "decaf"
+      },
+      {
+        "name": "Jairo Arcila Borbón Rosado",
+        "notes": "Clean, sweet and bright with notes of sugarcane, meyer lemon, lemongrass and dark chocolate",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Diego Bermudez Red Plum Thermal Shock",
+        "notes": "Very sweet and jammy, with candy-like raspberry and plum notes as well as fragrant red floral aromas",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Refisa West Arsi",
+        "notes": "Incredibly sweet, with notes of stone fruit like apricot, caramel and a vanilla custard like-mouthfeel and aftertaste",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Lugmapata Sidra Anaerobic Washed",
+        "notes": "Sweet and complex, with notes of lychee, apricot and butterscotch, and clean",
+        "origin": "Ecuador",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Hada Natural",
+        "notes": "Jammy deep red fruit notes like strawberry and raspberry, chocolatey undertones, and lots of sweetness",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Sells whole-bean bags of single-origin, single-estate and blended coffees online and on Amazon, plus wholesale programs and La Marzocco equipment solutions from its Little Haiti roastery.",
+    "tagline": "Miami Coffee Roaster Wholesale"
+  },
+  {
+    "name": "Oceana Coffee Roasters",
+    "city": "Tequesta, FL",
+    "region": "miami",
+    "website": "https://oceanacoffee.com",
+    "summary": "Multi award and medal winning specialty coffee roaster established in 2011 in Tequesta (northern Palm Beach County), operating a roastery tasting room and a cafe; its Santa Monica Pink Bourbon Honey Co-Ferment Strawberry scored 93 points at CoffeeReview.com.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Bali Blue Moon Organic - Medium Dark Roast",
+        "roastLevel": "Medium Dark",
+        "notes": "Exotic, flavorful stone fruit and chocolate notes, with a rich full body and Dutch chocolate tones",
+        "origin": "Bali, Indonesia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia - Planadas",
+        "notes": "Balanced flavor profile with notes of orange, caramel, and cherry",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Sumatra Mandheling - Medium Dark Roast",
+        "roastLevel": "Medium Dark",
+        "notes": "Spicy chocolate, plum, rosemary, lightly scorched pine, and lantana-like flowers in aroma and cup",
+        "origin": "Sumatra, Indonesia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Costa Rica - Medium Roast",
+        "roastLevel": "Medium",
+        "notes": "Deep chocolate notes, toasted almonds, and a touch of orange",
+        "origin": "Costa Rica (Naranjo)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "India Monsooned Malabar - Dark Roast",
+        "roastLevel": "Dark",
+        "notes": "Notes of spice, nuts, and a hint of sweetness",
+        "origin": "India",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Mexico Chiapas - Medium Roast",
+        "roastLevel": "Medium",
+        "notes": "Soft nutty notes, dark chocolate, sweet, with a mild acidity",
+        "origin": "Mexico (Chiapas)",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Sells its own roasted single-origin coffees and blends as whole-bean bags and K-Cups online, with wholesale supply and two retail coffee shop locations in Tequesta.",
+    "tagline": "Multi award and medal winning Specialty Coffee Roaster Established in 2011"
   },
   {
     "name": "Lineage Coffee Roasting",
@@ -830,7 +956,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "city": "Lakeland, FL",
     "region": "orlando",
     "website": "https://concordcoffee.com/",
-    "summary": "Lakeland's small-batch roastery-cafe on South Florida Avenue, roasting every bean in town, with a second location now open inside the Orlando Health Watson Clinic Lakeland Highlands Hospital (opened July 2026).",
+    "summary": "Lakeland's small-batch roastery-cafe on South Florida Avenue, roasting every bean in town, now one of four Concord Coffee locations: the Lakeland flagship, downtown Winter Haven (opened January 2026), a Gainesville cafe near UF, and a cafe inside the Orlando Health Watson Clinic Lakeland Highlands Hospital (opened July 2026).",
     "tagline": "Good things happen over coffee",
     "roastsOwn": true,
     "beans": [
@@ -908,11 +1034,111 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "offers": ""
   },
   {
+    "name": "Patriot Coffee Roasters",
+    "city": "Lakeland",
+    "region": "orlando",
+    "website": "https://patriotcraftcoffee.com",
+    "summary": "Small-batch craft roaster founded in March 2015 in Downtown Lakeland by Chris McArthur, with a commercial roastery opened in January 2016. Coffee is roasted to order in small batches each week, and bags are carried in hundreds of Publix stores across Florida as well as central Florida cafes like Black & Brew.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Colombia Cauca",
+        "notes": "Raisin, Cherry Cola, Amaretto, Spice",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Narino",
+        "notes": "Red Grape, Honey, Praline",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Huila",
+        "notes": "Juicy Apple, Brown Sugar, Orange",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Ethiopia Durato Bombe Natural",
+        "notes": "Boysenberry Pie, Vanilla",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Guatemala Huehuetenango",
+        "notes": "Pear, Brown Sugar, Honey",
+        "origin": "Guatemala",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Market Blend",
+        "notes": "Milk Chocolate, Baked Apple, Walnut",
+        "origin": "Latin America",
+        "kind": "blend"
+      },
+      {
+        "name": "Peru La Florida",
+        "notes": "Creamy, Dark Chocolate, Toasted Walnut",
+        "origin": "Peru",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Sells fresh-roasted retail bags online (organized into Classic, Balanced, Modern profiles plus bundles), Patriot Coffee Club subscriptions like the Explorer, and wholesale/retail distribution through Publix and local cafes.",
+    "tagline": "The premiere craft coffee roaster in Central Florida"
+  },
+  {
+    "name": "Axum Coffee",
+    "city": "Winter Garden",
+    "region": "orlando",
+    "website": "https://www.axumcoffee.com",
+    "summary": "Mission-driven coffee house and roastery on Plant Street in historic downtown Winter Garden, open since 2010, that directs its profits to humanitarian causes and supports coffee farmers through direct-trade purchases. It roasts its own beans and runs multiple Winter Garden locations including the flagship cafe and a Plant Street Market stand.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "House Blend",
+        "roastLevel": "Medium",
+        "notes": "Apricot + Jasmine + Roasted Nuts",
+        "kind": "blend"
+      },
+      {
+        "name": "Ethiopia Sidama",
+        "roastLevel": "Medium",
+        "notes": "Melon + Blueberry + Hibiscus",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Brazil Medium Roast",
+        "roastLevel": "Medium",
+        "notes": "Caramel + Honey + Milk Chocolate",
+        "origin": "Brazil",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Brazil Dark Roast",
+        "roastLevel": "Dark",
+        "notes": "Full Body + Mixed Nuts + Dark Chocolate",
+        "origin": "Brazil",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Decaf Colombia",
+        "roastLevel": "Medium",
+        "notes": "Cherry Cola + Shortbread + Roasted Nuts",
+        "origin": "Colombia",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Sells whole-bean retail bags online and in its cafes, plus wholesale and corporate gifting programs, alongside a full espresso-bar cafe menu at its Winter Garden locations.",
+    "tagline": "Axum Coffee exists to bring hope to hard places"
+  },
+  {
     "name": "Buddy Brew Coffee",
     "city": "Tampa",
     "region": "tampa",
     "website": "https://www.buddybrew.com",
-    "summary": "Tampa's flagship 'Brew Good. Do Good.' roaster since 2010, with multiple cafes around the bay and beans roasted and shipped same day.",
+    "summary": "Tampa's flagship 'Brew Good. Do Good.' roaster since 2010, now nearly doubling its footprint with ten new cafes inside Sprouts Farmers Markets across Tampa Bay and Southwest Florida (including its first Pinellas County cafe), with beans roasted and shipped same day.",
     "tagline": "Brew Good, Do Good",
     "roastsOwn": true,
     "beans": [
@@ -1182,7 +1408,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "city": "St. Petersburg",
     "region": "tampa",
     "website": "https://paradecocoffee.com",
-    "summary": "Art deco-inspired downtown St. Pete cafe roasting in-house with a sustainability bent — zero-emission roaster and partnerships with women-owned farms; now two locations, with a second waterfront cafe at SkyBeach Resort in the Skyway Marina District (opened spring 2025).",
+    "summary": "Art deco-inspired downtown St. Pete cafe roasting in-house with a sustainability bent — zero-emission roaster and partnerships with women-owned farms; now three locations: the downtown original, a waterfront cafe at SkyBeach Resort in the Skyway Marina District (opened spring 2025), and a newly opened third cafe with a large production kitchen at Marina Village, 4725 34th Street South (opened late September 2026).",
     "tagline": "Bringing you daily doses of Paradise",
     "roastsOwn": true,
     "beans": [
@@ -1304,6 +1530,97 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
       }
     ],
     "offers": ""
+  },
+  {
+    "name": "Blind Tiger Coffee Roasters",
+    "city": "Tampa",
+    "region": "tampa",
+    "website": "https://blindtigercoffeeroasters.com",
+    "summary": "Tampa cafe group and small-batch roaster that started in Ybor City in 2015 and has grown to multiple locations around Tampa (Ybor City, SoHo, downtown, MLK Blvd). All beans are roasted weekly in-house at the Blind Tiger Cafe in Tampa.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Colombia Anserma",
+        "notes": "Delightful notes of cinnamon, caramel, and clementine",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Mexico Chiapas",
+        "notes": "Chocolate malt, sweet cream, and raspberry",
+        "origin": "Mexico",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Ethiopia Yirgacheffe",
+        "notes": "Floral aromas, bright citrus acidity, and subtle fruit notes",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Blind Tiger House Blend",
+        "notes": "Smooth, nutty chocolate notes from Brazil Cerrado, balanced with the bright citrus undertones and caramel sweetness of Colombia Anserma",
+        "origin": "Brazil / Colombia",
+        "kind": "blend"
+      },
+      {
+        "name": "Pirate's Plunder",
+        "notes": "Zesty citrus, sweet caramel, delicate floral notes, and bold hints of blackberry and cocoa",
+        "kind": "blend"
+      },
+      {
+        "name": "Decaf",
+        "notes": "Notes of fudge, maple, and pecan",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Multiple Tampa cafes plus online sales of 8oz whole-bean bags, seasonal blends, and K-cups from their own roastery.",
+    "tagline": "Locally roasted weekly at the Blind Tiger Cafe in Tampa, Florida"
+  },
+  {
+    "name": "Look Alive Coffee",
+    "city": "St. Petersburg",
+    "region": "tampa",
+    "website": "https://lookalivecoffee.com",
+    "summary": "Specialty coffee roastery founded by Kelly Packard in St. Petersburg's Grand Central District (1920 1/2 1st Ave S). Primarily a wholesale roaster whose beans are popping up on cafe menus across Tampa Bay, it also sells retail bags online with twice-weekly roastery pickup.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Waykan Guatemala",
+        "notes": "Notes of brown sugar and green apple; tastes like fig, caramel, and pecan",
+        "origin": "Guatemala",
+        "kind": "single-origin"
+      },
+      {
+        "name": "El Puente Colombia",
+        "notes": "Rich notes of chocolate and cherry balanced with subtle notes of allspice",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Pablo Bonilla Costa Rica",
+        "notes": "Tropical notes of guava and a fresh cherry sweetness",
+        "origin": "Costa Rica",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Westside Blend",
+        "notes": "Notes of dark chocolate and a hint of fruit",
+        "kind": "blend"
+      },
+      {
+        "name": "Mile High Blend",
+        "notes": "Balanced notes of chocolate and raisin; tastes like chocolate, raisin, and vanilla",
+        "kind": "blend"
+      },
+      {
+        "name": "Half Caff Blend",
+        "notes": "Notes of caramel, chocolate, and toffee",
+        "kind": "blend"
+      }
+    ],
+    "offers": "Online whole-bean bags with roastery pickup (Tue/Fri 8-10am), a rotating single-origin subscription, wholesale to local cafes and businesses, plus commercial equipment and barista training.",
+    "tagline": "Specialty coffee roaster based in St. Petersburg, Florida offering exceptional coffee, commercial coffee equipment, and barista training"
   },
   {
     "name": "Bold Bean Coffee Roasters",
@@ -1802,6 +2119,96 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
       }
     ],
     "offers": "Monthly coffee subscription: choose one to four 12 oz bags (or a 5 lb bag) of micro-roasted specialty coffee, roasted and shipped within 48 hours of the start date, recurring monthly, cancel anytime. Also offers a customizable Coffee Sampler Box with three 4 oz samples."
+  },
+  {
+    "name": "Relámpago Coffee Lab & Roasting",
+    "city": "St. Augustine",
+    "region": "jax",
+    "website": "https://www.relampagocoffee.com",
+    "summary": "Specialty roaster and coffee lab in historic downtown St. Augustine, established 2015, that sources and roasts all of its own coffees — from approachable blends to high-scoring auction lots — with a cafe at 74 Spanish St and a roastery inside DOS Coffee & Wine on San Marco Ave.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Lightning Piglet—Ethiopia Blend",
+        "notes": "Peach, Earl Grey, maple syrup",
+        "origin": "Ethiopia (Guji and Sidama regions, 1900-2300m)",
+        "kind": "blend"
+      },
+      {
+        "name": "Ethiopia--Layo Teraga",
+        "notes": "Mango, mandarin orange, juicy",
+        "origin": "Uraga, Guji, Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Reliable--blend",
+        "roastLevel": "medium-dark",
+        "notes": "Nutty, chocolate — the closest we get to a 'dark' roast; a people-pleasing, traditional cup",
+        "kind": "blend"
+      },
+      {
+        "name": "Espresso--Champion Jumper (House)",
+        "notes": "Traditional with a bolt of flavor and a sweet finish; roasted and blended to punch through milk, but tastes great as a double shot too",
+        "kind": "espresso"
+      },
+      {
+        "name": "Guatemala Swiss Water Decaf",
+        "notes": "Swiss Water process decaf",
+        "origin": "Guatemala",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Sells whole-bean bags online and in-cafe, 2- and 4-week coffee subscriptions (2-lb bags, free shipping), and runs an espresso-focused cafe on Spanish Street.",
+    "tagline": "Approachable and fun blends, high-scoring auction coffees, and unique, small, single-variety lots"
+  },
+  {
+    "name": "Brass Tacks Coffee Co.",
+    "city": "Jacksonville",
+    "region": "jax",
+    "website": "https://www.brasstackscoffee.com",
+    "summary": "Jacksonville roaster founded in 2013 by Steven and Justin, who moved into their own roasting facility in Green Cove Springs in 2017 and opened their first cafe on Southside Boulevard; they roast smooth, approachable small-batch coffees from single origins to signature blends.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Dawn Patrol (Breakfast Blend)",
+        "roastLevel": "light-medium",
+        "notes": "Lively, floral, refreshing — citrus, honey, light florals",
+        "origin": "Ethiopia/Colombia",
+        "kind": "blend"
+      },
+      {
+        "name": "Beach Cruiser",
+        "roastLevel": "medium",
+        "notes": "Cozy, chocolate forward, low acid — cocoa, toasted sugar, soft caramel",
+        "kind": "blend"
+      },
+      {
+        "name": "Dark Skies",
+        "roastLevel": "modern dark",
+        "notes": "Bold, deep, sweetly rich — dark chocolate, molasses, roasted nuts",
+        "kind": "blend"
+      },
+      {
+        "name": "No Wake Zone (Decaf)",
+        "roastLevel": "medium",
+        "notes": "Smooth, sweet, relaxed — chocolate, caramel, toasted almond",
+        "kind": "decaf"
+      },
+      {
+        "name": "Ethiopian Yirgacheffe",
+        "notes": "We taste: peaches, lemon, floral",
+        "origin": "Yirgacheffe, Ethiopia (washed, 2000 masl)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Brazil Legender",
+        "notes": "We taste: chocolate, nutty",
+        "origin": "Brazil (natural, 1100 masl)",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Sells fresh-roasted whole-bean bags online and at their Jacksonville cafe, with a wholesale coffee partnership program for shops and restaurants.",
+    "tagline": "High-quality, small-batch coffee for all of your brewing needs"
   },
   {
     "name": "Methodical Coffee",
@@ -2545,7 +2952,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "single-origin"
       }
     ],
-    "offers": "Coffee subscription (charlestoncoffeeroasters.com/subscribe/) with 10% subscriber discount on all orders and occasional exclusive promotions; Coffee of the Month Club delivering two 12 oz bags of freshly roasted seasonal favorites monthly with tasting and origin notes in a gift box, terms of 3/6/9/12 months or until cancel, code CLUB20 for 20% off first shipment; free shipping on orders of $20+."
+    "offers": "Coffee subscription (charlestoncoffeeroasters.com/subscribe/) with 15% subscriber discount (not valid on Coffee of the Month Club); Coffee of the Month Club delivering two bags of freshly roasted seasonal favorite coffees monthly with options of 3/6/9/12 months or ongoing until cancel, code CLUB20 for 20% off first shipment and free shipping on club orders of $20+; free shipping on all orders of $40+."
   },
   {
     "name": "Sightsee",
@@ -2832,5 +3239,55 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
       }
     ],
     "offers": "\"Three and Slap Your Knee\" coffee subscription: pick any 3 of their coffees, shipped once a month, $45.95 (product page on birchinlanecoffee.com)."
+  },
+  {
+    "name": "King Bean Coffee Roasters",
+    "city": "North Charleston, SC",
+    "region": "sc",
+    "website": "https://kingbean.com",
+    "summary": "Founded by Kurt Weinberger in 1994 (started in his parents' garage), King Bean is one of Charleston's longest-running craft roasters, celebrating 30 years in 2024. It roasts on an Italian Petroncini roaster in the Park Circle neighborhood and is a longtime wholesale supplier to Charleston restaurants, with an on-site cafe at the roastery.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Colombian",
+        "roastLevel": "Medium",
+        "notes": "Sweet Citrus, Brown Sugar, Chocolate",
+        "origin": "Antioquia, Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Espresso Di Binasco",
+        "roastLevel": "Medium-Dark",
+        "notes": "Molasses, Toasted Nuts, Sturdy",
+        "kind": "espresso"
+      },
+      {
+        "name": "Twenty Strong",
+        "roastLevel": "Medium-Dark",
+        "notes": "Cocoa, Dark Berry, Full-Bodied",
+        "kind": "blend"
+      },
+      {
+        "name": "Sullivan's Blend",
+        "roastLevel": "Medium-Dark",
+        "notes": "Rich, Caramelized Sugar, Subtle Fruit",
+        "kind": "blend"
+      },
+      {
+        "name": "Brasil Swiss Water Decaf",
+        "roastLevel": "Medium-Dark",
+        "notes": "Brown Sugar, Milk Chocolate, Smooth",
+        "origin": "Brazil",
+        "kind": "decaf"
+      },
+      {
+        "name": "Charleston Praline",
+        "roastLevel": "Medium",
+        "notes": "Caramel, Nutty, Buttery Toffee",
+        "kind": "other"
+      }
+    ],
+    "offers": "Sells whole-bean bags and nitro cold brew online, supplies wholesale coffee to Charleston-area restaurants and cafes, and runs an on-site cafe at its North Charleston roastery.",
+    "tagline": "Small-batch coffee roasted in Charleston since 1994"
   }
 ];
