@@ -257,7 +257,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "single-origin"
       }
     ],
-    "offers": "Coffee subscriptions confirmed on-site: African Single Origin, South and Central America Single Origin, Espresso, and Office Coffee subscription products. Per'La Coffee Rewards loyalty program confirmed at /pages/loyalty-program (\"shop, earn, redeem\" — 5 points per $1, referral/birthday bonuses, points redeemable for discount and free-shipping coupons). Could not confirm the blanket \"free shipping on subscriptions\" or \"pause/skip/cancel anytime\" wording since product pages were bot-blocked."
+    "offers": "Coffee subscriptions confirmed on-site: Roaster's Choice (rotating roaster-picked coffees), Espresso (Espresso Fino or Espresso Vivo — choose bag size, grind and delivery schedule, 10% off for subscribing), African Single Origin, South and Central America Single Origin, and Office Coffee subscription products. Sampler Box of six 4 oz bags ($39). Per'La Coffee Rewards loyalty program confirmed at /pages/loyalty-program (\"shop, earn, redeem\" — 5 points per $1, referral/birthday bonuses, points redeemable for discount and free-shipping coupons)."
   },
   {
     "name": "Vice City Bean",
@@ -565,7 +565,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "decaf"
       }
     ],
-    "offers": ""
+    "offers": "Coffee subscription available via the online shop; beans also sold as 12 oz bags (blends $20), 5 lb bulk bags ($85), pour-over packs (8-count boxes, e.g. Finca El Manzano and Finca La Primavera), Finca Naya K-Cups, and Miami Blend Nespresso-compatible pods (14-count, $17.50)."
   },
   {
     "name": "Great Circle Coffee",
@@ -677,6 +677,93 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     ],
     "offers": "Sells its own roasted single-origin coffees and blends as whole-bean bags and K-Cups online, with wholesale supply and three retail cafe locations: two in Tequesta and a new flagship roastery cafe with drive-through in Lake Park.",
     "tagline": "Multi award and medal winning Specialty Coffee Roaster Established in 2011"
+  },
+  {
+    "name": "Pumphouse Coffee Roasters",
+    "city": "Jupiter, FL",
+    "region": "miami",
+    "website": "https://pumphousecoffee.com",
+    "summary": "Small-batch specialty roaster born in Jupiter with a surf-culture identity (blends named Full Send, Deep Drop, Beach Entry), now roasting to order in West Palm Beach while running its Jupiter cafe on N Highway A1A. Its lineup spans light-to-dark blends on a 1-5 roast scale plus a single-origin collection.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Deep Drop Blend",
+        "roastLevel": "4 of 5",
+        "notes": "Sweet, nutty, and round",
+        "kind": "espresso"
+      },
+      {
+        "name": "Full Send - Dark Blend",
+        "roastLevel": "5 of 5 (darkest)",
+        "notes": "Smoke and dark chocolate; heavy, smoky",
+        "kind": "blend"
+      },
+      {
+        "name": "Beach Entry Blend",
+        "roastLevel": "4 of 5",
+        "notes": "Baker's chocolate, caramel, mellow",
+        "kind": "blend"
+      },
+      {
+        "name": "Tasty Town Espresso & Drip Blend",
+        "roastLevel": "3-4 of 5",
+        "notes": "Lively, floral, fruity",
+        "kind": "espresso"
+      },
+      {
+        "name": "Competing Theories Blend",
+        "roastLevel": "2 of 5 (light)",
+        "notes": "Complex, fruity, citrus",
+        "kind": "blend"
+      },
+      {
+        "name": "Pumphouse Holiday Blend (limited time)",
+        "roastLevel": "4 of 5",
+        "notes": "Cranberry, spices, cacao, and praline",
+        "origin": "Sumatra, Brazil, El Salvador",
+        "kind": "blend"
+      }
+    ],
+    "offers": "Sells whole-bean blends and single-origin coffees online (bags from around $24) including a five-blend 'Blend Box' sampler with tasting card, and operates a Jupiter cafe open daily.",
+    "tagline": "Roasted to order in West Palm Beach, FL"
+  },
+  {
+    "name": "Macondo Coffee Roasters",
+    "city": "Miami",
+    "region": "miami",
+    "website": "https://www.macondocoffee.com",
+    "summary": "Colombian specialty roaster challenging Miami's cafecito tradition with 100% Colombian coffee sourced directly from family-owned fincas in Huila, Antioquia, Caldas and Quindio and roasted in Miami (Doral roastery). Operates multiple cafes across the city including Little Havana's Calle Ocho, Doral, Kendall, Coral Gables and Downtown.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Light Roast",
+        "roastLevel": "Light",
+        "notes": "Our light roast has a bright citrus flavor, with hints of sweet caramel and green tea.",
+        "origin": "Colombia",
+        "kind": "other"
+      },
+      {
+        "name": "Medium Roast",
+        "roastLevel": "Medium",
+        "notes": "Our medium roast has a strong and sweet flavor, with a slight hint of chocolate and nutty undertones.",
+        "origin": "Colombia",
+        "kind": "other"
+      },
+      {
+        "name": "Dark Roast",
+        "roastLevel": "Dark",
+        "notes": "Our dark roast has an intense chocolate flavor, caramel sweetness, and hints of nutmeg.",
+        "origin": "Colombia",
+        "kind": "other"
+      },
+      {
+        "name": "Decaf",
+        "notes": "Single origin, freshly roasted coffee, without the caffeine.",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Sells 12-oz bags of its Colombian light, medium, dark and decaf roasts through its online store and serves its own roasts at multiple Miami cafe locations.",
+    "tagline": "Directly sourced and roasted in Miami"
   },
   {
     "name": "Lineage Coffee Roasting",
@@ -799,67 +886,66 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "beans": [
       {
         "name": "Midnight Oil Blend",
-        "notes": "A smooth, rich and bold dark roast of 100% Arabica beans.",
         "roastLevel": "dark",
+        "notes": "A smooth, rich and bold dark roast of 100% Arabica beans.",
         "kind": "blend"
       },
       {
         "name": "Orange Avenue Blend",
-        "notes": "Chocolate and caramel notes with bright citrus for a balanced cup.",
         "roastLevel": "light",
+        "notes": "Chocolate, caramel, and citrus — a light roast of 100% Arabica beans.",
         "kind": "blend"
       },
       {
         "name": "Farmhouse Blend",
-        "notes": "A medium roast with notes of cherry, brown sugar and chocolate.",
         "roastLevel": "medium",
+        "notes": "A medium roast with notes of cherry, brown sugar and chocolate.",
         "kind": "blend"
       },
       {
         "name": "Roaster's Select",
-        "notes": "A rotating monthly single-origin roast from a different origin each month, offered whole bean only.",
+        "notes": "A rotating monthly single-origin roast from a different origin each month; the December offering was a Papua New Guinea medium roast with almond, berry, and toffee notes.",
         "origin": "Rotating monthly single origin",
         "kind": "single-origin"
       },
       {
         "name": "Ethiopia Guji Single Origin",
-        "notes": "A washed light roast with high clarity and classic blueberry aroma and flavor.",
         "roastLevel": "light",
+        "notes": "Washed light roast with tasting notes of strawberry, cocoa, and cream.",
         "origin": "Ethiopia, Guji",
         "kind": "single-origin"
       },
       {
+        "name": "Ethiopia Sidama Single Origin",
+        "roastLevel": "light",
+        "notes": "Natural process light roast grown at 2,100 MASL with tasting notes of melon, cherry, and honey.",
+        "origin": "Ethiopia, Sidama",
+        "kind": "single-origin"
+      },
+      {
         "name": "Colombia Cauca Single Origin",
-        "notes": "A smooth, flavorful medium-roast single origin from Colombia's Cauca region.",
-        "roastLevel": "medium",
+        "notes": "Flavor notes: sweet, citrus, brown sugar.",
         "origin": "Colombia, Cauca",
         "kind": "single-origin"
       },
       {
-        "name": "Honduras Lempira Single Origin",
-        "notes": "A medium-roast single origin from the Lempira region of Honduras with bright acidity and fruity character.",
+        "name": "Colombia Risaralda Single Origin",
         "roastLevel": "medium",
-        "origin": "Honduras, Lempira",
+        "notes": "A medium roast with citrus, cinnamon, and almond notes.",
+        "origin": "Colombia, Risaralda",
         "kind": "single-origin"
       },
       {
         "name": "Mexico Cristal Single Origin",
-        "notes": "A single-origin Mexican coffee on Foxtail's single-origin lineup.",
         "roastLevel": "medium",
-        "origin": "Mexico",
-        "kind": "single-origin"
-      },
-      {
-        "name": "Mexico Chiapas Single Origin",
-        "notes": "A medium-roast single origin from the Chiapas region of Mexico with notes of chocolate, caramel and praline.",
-        "roastLevel": "medium",
+        "notes": "From Chiapas, with notes of chocolate, caramel, and praline.",
         "origin": "Mexico, Chiapas",
         "kind": "single-origin"
       },
       {
         "name": "Colombia Decaf",
-        "notes": "A Swiss Water process decaf (chemical-free) with notes of chocolate and caramel.",
         "roastLevel": "medium-dark",
+        "notes": "A Swiss Water process decaf (chemical-free) with notes of chocolate and caramel.",
         "origin": "Colombia",
         "kind": "decaf"
       }
@@ -1134,6 +1220,96 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "tagline": "Axum Coffee exists to bring hope to hard places"
   },
   {
+    "name": "Barnie's Coffee & Tea Co.",
+    "city": "Orlando",
+    "region": "orlando",
+    "website": "https://www.barniescoffee.com",
+    "summary": "Central Florida coffee roaster founded in 1980, now celebrating 45 years of roasting; all roasting, packaging and distribution happens at its Orlando production center, with a flagship cafe on Park Avenue in Winter Park and licensed cafes at UCF, Orlando International Airport Terminal C, Rollins College, Stetson University and the Orlando Science Center.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Peru Single Origin",
+        "roastLevel": "Medium-dark",
+        "notes": "Dark chocolate, dried fruit, and cherry — a darker Peruvian roast with balanced notes of dark chocolate and cherry",
+        "origin": "Peru (washed Arabica)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Honduras Single Origin",
+        "roastLevel": "Medium",
+        "notes": "Floral, Dried Fruit, Almonds",
+        "origin": "Honduras",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Single Origin",
+        "roastLevel": "Light-medium",
+        "notes": "Bright, fruity, winey, with dark chocolate — a full-bodied Colombian coffee with balanced notes of fruit and rich chocolate",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Sumatra Single Origin",
+        "roastLevel": "Medium",
+        "notes": "Floral, molasses, earthy, and cocoa — floral aromas with a lush body and notes of cocoa",
+        "origin": "Sumatra, Indonesia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Tucano Espresso",
+        "roastLevel": "Light-medium",
+        "notes": "Chocolate and caramel notes — farmed at Daterra Farm in Brazil",
+        "origin": "Daterra Farm, Brazil",
+        "kind": "espresso"
+      }
+    ],
+    "offers": "Sells whole-bean and ground bags plus single-serve K-cups through its online store, runs wholesale/licensed cafe partnerships, and operates its flagship Winter Park cafe.",
+    "tagline": "45 years of roasting coffee"
+  },
+  {
+    "name": "Trilogy Coffee Roasting Co.",
+    "city": "DeLand",
+    "region": "orlando",
+    "website": "https://trilogycoffee.com",
+    "summary": "Small-batch specialty roaster and cafe in historic downtown DeLand (Central Florida, about 35 minutes north of Orlando) describing itself as fresh roasted specialty coffee in Central Florida; its bags are seasonal, specialty grade, custom roasted and packed fresh in biodegradable coffee bags.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Colombia Corazon y Alma",
+        "roastLevel": "Medium",
+        "notes": "Medium roast with notes of cocoa, caramel & citrus.",
+        "origin": "Colombia (Caturra and Castillo, washed process)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Boulevard Blend",
+        "roastLevel": "Medium",
+        "notes": "Medium roast with notes of dark chocolate, navel orange, hazelnut, & honey sweetness.",
+        "kind": "blend"
+      },
+      {
+        "name": "Sangre y Trueno Espresso",
+        "roastLevel": "Medium-dark",
+        "notes": "Medium-dark roast with notes of dark chocolate, molasses & dark fruit notes.",
+        "origin": "Colombia and Brazil",
+        "kind": "espresso"
+      },
+      {
+        "name": "Trilogy Cold Brew Blend",
+        "roastLevel": "Medium",
+        "notes": "Medium roast with notes of cocoa, caramel, almond, and citrus.",
+        "kind": "blend"
+      },
+      {
+        "name": "Magda's Blend (Half Decaf)",
+        "notes": "Combines our Colombia Corazon y Alma with our Colombia Sugar Cane Decaf",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Sells roasted-to-order coffee bags online, a coffee subscription from $15/month with selectable bags per month, roast level and grind, and runs its downtown DeLand cafe with Trilogy Cold Brew and nitro cold brew on tap.",
+    "tagline": "Fresh roasted specialty coffee in Central Florida"
+  },
+  {
     "name": "Buddy Brew Coffee",
     "city": "Tampa",
     "region": "tampa",
@@ -1338,27 +1514,39 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "blend"
       },
       {
-        "name": "Ethiopia Nano Genji",
-        "notes": "Key lime, Meyer lemon, and floral.",
-        "origin": "Agaro, Ethiopia (washed)",
+        "name": "Ethiopia Duromina",
+        "notes": "Strawberry, clementine, and brown sugar — ripe, sultry melon and apricot sweetness tied together by vibrant Meyer lemon acidity.",
+        "origin": "Agaro, Western Ethiopia (washed heirloom, 1900-2100 masl)",
         "kind": "single-origin"
       },
       {
-        "name": "Ethiopia Sidamo Dale",
-        "notes": "Peach tea, brown sugar, and raspberry lemonade.",
-        "origin": "Sidamo, Ethiopia (washed)",
+        "name": "Ethiopia Bochessa",
+        "notes": "Tasting notes not captured on indexed pages (listed from $28.00).",
+        "origin": "Ethiopia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Kenya Kiamugumo AB",
+        "notes": "Tasting notes not captured on indexed pages.",
+        "origin": "Kenya",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Bolivia Copacabana",
+        "notes": "Tasting notes not captured on indexed pages (listed from $23.00).",
+        "origin": "Bolivia",
         "kind": "single-origin"
       },
       {
         "name": "Colombia Santiago Patiño",
-        "notes": "Berry jam, cacao, honey, and cherry candy.",
-        "origin": "Salento, Quindío, Colombia (natural, single farmer lot)",
+        "notes": "Berry jam, cacao, honey, and cherry hard candy.",
+        "origin": "Palestina, Salento, Quindío, Colombia (natural, single farmer lot, 1850 masl)",
         "kind": "single-origin"
       },
       {
         "name": "Peru German Carranza Barboza",
         "notes": "Coffee blossom, lemon-lime soda, and baking spices.",
-        "origin": "Amazonas, Peru (anaerobic washed, single farmer lot)",
+        "origin": "Amazonas, Peru (anaerobic washed, single farmer lot, 1650 masl)",
         "kind": "single-origin"
       },
       {
@@ -1368,19 +1556,13 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "single-origin"
       },
       {
-        "name": "Mexico El Aguacate",
-        "notes": "Dried apricot, almond nougat, and dark chocolate.",
-        "origin": "San Agustín Loxicha, Oaxaca, Mexico (washed)",
-        "kind": "single-origin"
-      },
-      {
         "name": "Decaf Colombia",
         "notes": "Apricot, marshmallow fluff, and lemon candy.",
-        "origin": "Colombia (natural, decaf)",
+        "origin": "Colombia (natural E.A. decaf, 1700-1900 masl)",
         "kind": "decaf"
       }
     ],
-    "offers": ""
+    "offers": "Coffee subscription confirmed at banditcoffee.co/products/subscription — single-origin whole bean coffee roasted for each shipment; online orders are roasted to order and shipped the following Wednesday."
   },
   {
     "name": "Perq Coffee Bar",
@@ -1519,7 +1701,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "city": "Tampa",
     "region": "tampa",
     "website": "https://blindtigercoffeeroasters.com",
-    "summary": "Tampa cafe group and small-batch roaster that started in Ybor City in 2015 and has grown to seven cafes around Tampa Bay (including Ybor City, SoHo, MLK Blvd, Westchase, and two downtown locations — the newest opened in Rivergate Tower in mid-2026), with further expansion and grocery distribution in the works. All beans are roasted weekly in-house at the Blind Tiger Cafe in Tampa.",
+    "summary": "Tampa cafe group and small-batch roaster that started in Ybor City in 2015 and has grown to nine company-owned cafes around Tampa Bay (including Ybor City, SoHo, MLK Blvd, Westchase, and two downtown locations — the ninth opened in Rivergate Tower in mid-2026), with six to eight more locations planned over the next 24 months and grocery distribution underway (Rolling Oats and Fresh Thyme). All beans are roasted weekly in-house at the Blind Tiger Cafe in Tampa.",
     "roastsOwn": true,
     "beans": [
       {
@@ -1626,6 +1808,85 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     ],
     "offers": "Online whole-bean bags with roastery pickup (Tue/Fri 8-10am), a rotating single-origin subscription, wholesale to local cafes and businesses, plus commercial equipment and barista training.",
     "tagline": "Specialty coffee roaster based in St. Petersburg, Florida offering exceptional coffee, commercial coffee equipment, and barista training"
+  },
+  {
+    "name": "Spaddy's Coffee Co.",
+    "city": "Tampa",
+    "region": "tampa",
+    "website": "https://spaddyscoffee.com",
+    "summary": "Tampa small-batch roaster and cafe that started as a mobile coffee bar in 2015 and grew into a roasting operation with neighborhood cafes in Seminole Heights (5206 N Florida Ave) and South Tampa (6102 S MacDill Ave). Known for its outdoor courtyard cafe and community focus in Seminole Heights.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Heights Blend",
+        "roastLevel": "true medium roast",
+        "notes": "Tasting Notes: Chocolate, Peanut Butter, Lemon Zest — a 1:1 mix of Brazil Cerrado and Guatemala Q'anil; \"We use it as our house espresso, but don't be scared to throw this in the drip brewer or even on cold brew!\"",
+        "origin": "Brazil Cerrado + Guatemala Q'anil",
+        "kind": "blend"
+      },
+      {
+        "name": "Guatemala Huehuetenango",
+        "notes": "Citrus, orange, lime, peach, apple, and chocolate",
+        "origin": "Guatemala",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Honduras La Paz",
+        "notes": "Brownie batter, grapefruit, and nut",
+        "origin": "Honduras",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Sells retail bags of its own blends and single origins online and in its cafes, and offers wholesale with support for shops opening their first location or building a brand.",
+    "tagline": "Small-batch coffee roasted in Tampa Bay since 2015"
+  },
+  {
+    "name": "Black Crow Coffee Co.",
+    "city": "St. Petersburg",
+    "region": "tampa",
+    "website": "https://www.blackcrowcoffeeco.com",
+    "summary": "Owner-operated St. Pete roaster-cafe from Deana Hawk and Greg Bauman, roasting in St. Petersburg since 2016, with two neighborhood shops (Old Northeast at 722 2nd St N and Grand Central District at 2157 1st Ave S). Its site bills it as the first zero-waste-business coffee shop in St. Pete, diverting 90% of its waste from the landfill.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Honduras Guama Danta",
+        "notes": "Notes of milk chocolate, green apple, and almond; washed, light body, with nice acidity, a smooth body, and herb-like aromas",
+        "origin": "Honduras",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Peru Chasqui",
+        "notes": "Notes of chocolate, brown spice, and green apple; washed, light body",
+        "origin": "Peru",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Costa Rica Tarrazu Hot Springs",
+        "notes": "Cocoa, nutty, and stonefruit; light body — the roasted cup is described as fruity, with spicy notes of pepper and black currant",
+        "origin": "Costa Rica",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Nariño",
+        "notes": "Caramel, dried apricot, and citrus fruit; washed, medium body",
+        "origin": "Colombia",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Uganda Bududa",
+        "notes": "Dark chocolate, berry, and brown spice; washed, medium body",
+        "origin": "Uganda",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Brazil Salmo Plus Natural",
+        "notes": "Milk chocolate, peanut butter, raisin, and granola; natural, medium body",
+        "origin": "Brazil",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Operates two St. Pete cafes open daily and sells its own-roasted single-origin coffees via per-coffee product pages on its site, with a roast page detailing its in-house roasting.",
+    "tagline": "First Zero Waste Business Coffee Shop in St. Pete, Florida"
   },
   {
     "name": "Bold Bean Coffee Roasters",
@@ -1879,7 +2140,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "single-origin"
       }
     ],
-    "offers": "Customizable coffee subscriptions (House Blend from $31 every 4 weeks; espresso, dark star, decaf, roaster's choice, and seasonal options) with free shipping on all subscriptions and on orders $45+; orders roasted in Gainesville and shipped within 2 business days."
+    "offers": "Customizable coffee subscriptions from $31 every 4 weeks (House, Dark Star, Espresso, and Decaf blends at $31; Misty Mountain and Swamp Coast at $33; Coach's Signature and Two-A-Days at $39; plus Roaster's Choice with rotating single origins and seasonal blends) with free shipping on all subscriptions and on orders $45+; choose whole bean or ground, 2-4 bags, delivered weekly, every other week, or every 4 weeks."
   },
   {
     "name": "Lucky Goat Coffee Company",
@@ -2111,31 +2372,35 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "single-origin"
       },
       {
-        "name": "Peru Lima Coffee Co-Op",
-        "roastLevel": "medium",
-        "notes": "Cooked cranberry, mellow cooked blueberry, and nutmeg flavors with tangy acidity and mild sugary sweetness.",
-        "origin": "Cajamarca, Peru (washed process)",
+        "name": "Colombia ACES Finca La Bohemia",
+        "roastLevel": "light",
+        "notes": "Jasmine, lemon, amaretto, and almond flavors.",
+        "origin": "Narino, Colombia (washed Gesha)",
         "kind": "single-origin"
       },
       {
-        "name": "Mexico Marachi",
-        "roastLevel": "medium",
-        "notes": "Mild dried citrus and chocolate flavors with tart acidity and fruit-like sweetness.",
-        "origin": "Mexico (washed process)",
+        "name": "Costa Rica ACES Finca Chayote",
+        "notes": "Tasting notes not yet captured; product page confirmed live on the roaster's shop at verification.",
+        "origin": "Costa Rica",
         "kind": "single-origin"
       },
       {
-        "name": "Sumatra Harimau Tiger",
-        "roastLevel": "dark",
-        "notes": "Kahlua-like notes, mild fresh orange, and dried berry flavors with sugary sweetness and tart acidity.",
-        "origin": "Aceh, Sumatra (wet-hulled process)",
+        "name": "El Salvador Finca El Cedro",
+        "notes": "Tasting notes not yet captured; product page confirmed live on the roaster's shop at verification.",
+        "origin": "El Salvador",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Ethiopia Gogogu",
+        "notes": "Tasting notes not yet captured; product page confirmed live on the roaster's shop at verification.",
+        "origin": "Ethiopia",
         "kind": "single-origin"
       },
       {
         "name": "Decaf Colombia Huila",
         "roastLevel": "medium",
         "notes": "Graham and mellow savory flavors with good acidity and mild sweetness.",
-        "origin": "Huila, Colombia (washed process)",
+        "origin": "Huila, Colombia (washed process, sugarcane decaf)",
         "kind": "decaf"
       }
     ],
@@ -2201,13 +2466,22 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "name": "Beach Cruiser",
         "roastLevel": "medium",
         "notes": "Cozy, chocolate forward, low acid — cocoa, toasted sugar, soft caramel",
+        "origin": "Colombia/Guatemala",
         "kind": "blend"
       },
       {
         "name": "Dark Skies",
         "roastLevel": "modern dark",
         "notes": "Bold, deep, sweetly rich — dark chocolate, molasses, roasted nuts",
+        "origin": "Brazil/Colombia",
         "kind": "blend"
+      },
+      {
+        "name": "Flow State Espresso Blend",
+        "roastLevel": "medium",
+        "notes": "Sweet, balanced, modern specialty espresso — caramel, milk chocolate, gentle citrus",
+        "origin": "Brazil/Colombia",
+        "kind": "espresso"
       },
       {
         "name": "No Wake Zone (Decaf)",
@@ -2216,20 +2490,140 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "decaf"
       },
       {
-        "name": "Ethiopian Yirgacheffe",
-        "notes": "We taste: peaches, lemon, floral",
-        "origin": "Yirgacheffe, Ethiopia (washed, 2000 masl)",
+        "name": "Ethiopia Single Origin",
+        "roastLevel": "light",
+        "notes": "We taste: lime, raspberry, soft honey",
+        "origin": "Ethiopia (fully washed, 1800-2100 masl)",
         "kind": "single-origin"
       },
       {
-        "name": "Brazil Legender",
-        "notes": "We taste: chocolate, nutty",
-        "origin": "Brazil (natural, 1100 masl)",
+        "name": "Colombia Single Origin",
+        "roastLevel": "medium",
+        "notes": "We taste: milk chocolate, caramel, apricot",
+        "origin": "Colombia (fully washed, 1500-1600 masl)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Brazil Single Origin",
+        "notes": "We taste: dark chocolate, peanut butter",
+        "origin": "Brazil (natural, 915-1220 masl)",
         "kind": "single-origin"
       }
     ],
     "offers": "Sells fresh-roasted whole-bean bags online and at their Jacksonville cafe, with a wholesale coffee partnership program for shops and restaurants.",
     "tagline": "High-quality, small-batch coffee for all of your brewing needs"
+  },
+  {
+    "name": "Sweetwater Organic Coffee Co.",
+    "city": "Gainesville",
+    "region": "jax",
+    "website": "https://www.sweetwaterorganiccoffee.com",
+    "summary": "Gainesville roastery (1331 S Main St) that began as a small local roaster and relaunched under current ownership in January 2009; a Certified B Corp that roasts only 100% fair trade, shade-grown organic, specialty-grade Arabica sourced through the Cooperative Coffees importing co-op, paying a minimum of $2.20/lb for green coffee plus certification and quality premiums.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Ethiopia Sidama Light Roast",
+        "roastLevel": "Light",
+        "notes": "Citrus, floral, bergamot, cane syrup; Acidity: Bright",
+        "origin": "Ethiopia (Sidama)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Light Roast (Cauca)",
+        "roastLevel": "Light",
+        "notes": "Cherry, milk chocolate, honey; Acidity: Medium-to-high",
+        "origin": "Colombia (Cauca)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Nicaragua Light Roast",
+        "roastLevel": "Light",
+        "notes": "Flavor: Tobacco, Raisin, Milk Chocolate; Aroma: Vanilla, Malt, Dark Chocolate; Acidity: Mild",
+        "origin": "Nicaragua",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Peru French Roast (Pangoa)",
+        "roastLevel": "French (dark)",
+        "notes": "Flavor: Cocoa, cinnamon, sweet; Aroma: Molasses, nutty; Body: Full; Acidity: Low",
+        "origin": "Peru",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Mexico Full City Roast (Chiapas)",
+        "roastLevel": "Full City",
+        "notes": "Flavor: Toasted nuts, hints of dried fruit; Aroma: Cocoa, dried fig, mild vanilla; Body: Medium",
+        "origin": "Mexico (Chiapas, Maya Vinic cooperative)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Limited Lot Honduras Honey Processed",
+        "roastLevel": "Medium",
+        "notes": "Medium roast with sweet, fruity, and winey notes",
+        "origin": "Honduras",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Online retail of whole-bean and ground bags plus a wholesale program for coffee houses, markets, cafes, restaurants and food service (12oz, 1lb, 2lb and 5lb bags, 2-3 business day turnaround), with a training lab at the Gainesville roastery.",
+    "tagline": "100% fair trade, shade-grown organic, specialty-grade Arabica"
+  },
+  {
+    "name": "RedEye Coffee",
+    "city": "Tallahassee",
+    "region": "jax",
+    "website": "https://redeyecoffee.com",
+    "summary": "Tallahassee coffeehouse company with two cafes (Midtown on Thomasville Rd and Capital Circle NE) that took over hometown roaster Catalina Cafe's production operation in 2019 and roasts and packages its coffee in Tallahassee; now owned by Argonaut Coffee, whose founder started Argonaut in 2019.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Sunrise Blend",
+        "roastLevel": "Light-medium",
+        "notes": "Milk chocolate, roasted nuts, and sweet citrus - an annual blend of single-origin coffees currently in season",
+        "kind": "blend"
+      },
+      {
+        "name": "Media Noche",
+        "roastLevel": "Dark",
+        "notes": "Baker's chocolate and caramelized sugar - a blend of coffees from Brazil and Ethiopia, intentionally sourced and roasted right here in TLH",
+        "origin": "Brazil + Ethiopia",
+        "kind": "blend"
+      },
+      {
+        "name": "Costa Rica Naranjo La Rosa",
+        "roastLevel": "Light",
+        "notes": "Honey, candied walnuts, and pear - seasonal single-origin light roast",
+        "origin": "Costa Rica (Naranjo)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Burundi Ngozi Murambi",
+        "roastLevel": "Light",
+        "notes": "Black tea, honey, and peach - a seasonal offering from this farm, roasted Light",
+        "origin": "Burundi (Ngozi)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Guatemala Huehuetenango Asobagri",
+        "roastLevel": "Dark",
+        "notes": "Spiced Brown Sugar & Stone Fruits; Organic & Fair-Trade Certified",
+        "origin": "Guatemala (Huehuetenango)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Ethiopia Sidamo Decaf",
+        "notes": "Brown sugar, milk chocolate, and raisin - Swiss Water Process, a chemical free method that relies on water, temperature, and time to gently remove caffeine",
+        "origin": "Ethiopia (Sidamo)",
+        "kind": "decaf"
+      },
+      {
+        "name": "Pura Vida & Perezoso: Costa Rica Tarrazu",
+        "notes": "Pura Vida: fresh berries, grapes, and mild chocolate; Perezoso: cane syrup, berry jam, and sweet acidity - same Costa Rican beans processed two different ways",
+        "origin": "Costa Rica (Tarrazu)",
+        "kind": "single-origin"
+      }
+    ],
+    "offers": "Two Tallahassee cafes (Mon-Sat 7AM-7PM) plus online bagged coffee and tea in whole-bean or ground (12oz, 16oz and 5lb sizes), local delivery, and catering.",
+    "tagline": "Ethically sourced and proudly roasted right here in Tallahassee"
   },
   {
     "name": "Methodical Coffee",
@@ -2317,7 +2711,7 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "decaf"
       }
     ],
-    "offers": ""
+    "offers": "Roaster's Choice coffee subscription confirmed on-site (methodicalcoffee.com/products/roasters-choice-subscription): a rotating selection of the roastery's favorite 12 oz coffees, pitched at newer or curious coffee drinkers; price and delivery-frequency details not confirmed this pass."
   },
   {
     "name": "Due South Coffee Roasters",
@@ -2412,75 +2806,61 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "beans": [
       {
         "name": "Nostalgia",
-        "notes": "Dark chocolate, cocoa, roasted almond and hazelnut in their comfort-in-a-cup flagship blend.",
         "roastLevel": "medium-dark",
-        "kind": "blend"
+        "notes": "Dark chocolate and roasted hazelnut; full body and rich flavor, excellent for classic drip and French press, with a chocolatey, nutty profile that makes a beautifully balanced espresso.",
+        "origin": "Brazil",
+        "kind": "single-origin"
       },
       {
         "name": "Brazil Classico",
+        "roastLevel": "dark",
         "notes": "A smooth, chocolate-and-nut-forward everyday Brazilian single origin.",
-        "roastLevel": "medium-dark",
         "origin": "Brazil",
         "kind": "single-origin"
       },
       {
         "name": "Peru Lucero",
-        "notes": "Semi-dry white wine, caramel and milk chocolate; washed Caturra and Catimor from producer Lucero Anayeli Torres.",
         "roastLevel": "medium",
+        "notes": "Semi-dry white wine, caramel and milk chocolate; washed Caturra and Catimor from producer Lucero Anayeli Torres.",
         "origin": "El Diamante, Jaen, Peru",
         "kind": "single-origin"
       },
       {
-        "name": "El Salvador Ojo de Agua - Dehydrated Honey Process",
-        "notes": "Raspberry, blackberry, marmalade and prune from the Pola family's regenerative honey-process lot.",
-        "origin": "Juayua, Sonsonate, El Salvador",
-        "kind": "single-origin"
-      },
-      {
-        "name": "El Salvador Ojo de Agua - Natural Process",
-        "notes": "Pineapple and blackberry with plum acidity from the Pola family's regenerative natural-process lot.",
-        "origin": "Juayua, Sonsonate, El Salvador",
-        "kind": "single-origin"
-      },
-      {
-        "name": "Ethiopia Banko Taratu",
-        "notes": "Dry white flower with blueberry and strawberry sweetness and mild lime acidity; washed with extended fermentation.",
-        "origin": "Yirgacheffe, Ethiopia",
-        "kind": "single-origin"
-      },
-      {
-        "name": "Rwanda Mwito",
-        "notes": "Apricot, golden raisin and red currant in a light-roast natural process.",
+        "name": "Ethiopia Anasora",
         "roastLevel": "light",
-        "origin": "Nyamasheke, Western Province, Rwanda",
-        "kind": "single-origin"
-      },
-      {
-        "name": "Colombia Pink Bourbon",
-        "notes": "A tropical medley with a light agave aftertaste; light-roast Pink Bourbon best brewed on V60 or Aeropress.",
-        "roastLevel": "light",
-        "origin": "Colombia",
+        "notes": "Light-roast natural from a semi-forest coffee grown under indigenous shade trees at 2,200-2,300 masl, intercropped with spices, tuber crops, and false banana.",
+        "origin": "Anasora, South Guji Zone, Ethiopia",
         "kind": "single-origin"
       },
       {
         "name": "Uganda Sironko Micro Mill",
+        "roastLevel": "light",
         "notes": "Tropical fruit, honey and citrus with a syrupy body; washed micro-lot with a signature 40-hour fermentation.",
         "origin": "Sironko District, Eastern Uganda (Mt. Elgon)",
         "kind": "single-origin"
       },
       {
-        "name": "Fell & Fair Collaborative Blend",
-        "notes": "Chocolate, mulberry and adventure in a medium-roast collaboration blend with Fell & Fair (natural Rwanda and Brazil).",
-        "roastLevel": "medium",
+        "name": "Vibe '26 Seasonal Coffee Blend",
+        "roastLevel": "medium-light",
+        "notes": "Floral tea and a playful touch of sweetness; an equal-parts seasonal blend of Ethiopia Anasora and Peru Lucero.",
         "kind": "blend"
       },
       {
-        "name": "Terraform the City 2.0 (Bridge City x Propaganda)",
-        "notes": "Orange, sweet banana and stone-fruit aromatics with a lingering apricot acidity; collaboration release with Propaganda.",
-        "kind": "blend"
+        "name": "Costa Rica Myra",
+        "roastLevel": "medium-light",
+        "notes": "Blood orange, red grape and deep rum; limited-release natural process.",
+        "origin": "Costa Rica",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Decaf Colombia",
+        "roastLevel": "medium",
+        "notes": "Mountain Water Process decaf at a medium roast.",
+        "origin": "Colombia",
+        "kind": "decaf"
       }
     ],
-    "offers": "Bridge City Coffee Club subscription (weekly, bi-weekly, or monthly deliveries from $21, adjustable or pausable anytime) plus limited Rare Reserve / ultra-rare coffee releases (geisha, wush wush) shipped to your door."
+    "offers": "Bridge City Coffee Club subscription (weekly, bi-weekly, or monthly deliveries at $22/bag, auto-renews with skip or cancel anytime), subscribe-and-save on individual coffees at 5% off, plus a rotating Limited Release collection of small-lot coffees."
   },
   {
     "name": "Little River Roasting Co.",
@@ -3270,11 +3650,10 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
     "roastsOwn": true,
     "beans": [
       {
-        "name": "Colombian",
+        "name": "Espresso Prima",
         "roastLevel": "Medium",
-        "notes": "Sweet Citrus, Brown Sugar, Chocolate",
-        "origin": "Antioquia, Colombia",
-        "kind": "single-origin"
+        "notes": "Honey, Citrus Zest, Balanced",
+        "kind": "espresso"
       },
       {
         "name": "Espresso Di Binasco",
@@ -3283,15 +3662,16 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "kind": "espresso"
       },
       {
-        "name": "Twenty Strong",
-        "roastLevel": "Medium-Dark",
-        "notes": "Cocoa, Dark Berry, Full-Bodied",
-        "kind": "blend"
+        "name": "Colombian",
+        "roastLevel": "Medium",
+        "notes": "Sweet Citrus, Brown Sugar, Chocolate",
+        "origin": "Antioquia, Colombia",
+        "kind": "single-origin"
       },
       {
-        "name": "Sullivan's Blend",
-        "roastLevel": "Medium-Dark",
-        "notes": "Rich, Caramelized Sugar, Subtle Fruit",
+        "name": "French Roast",
+        "roastLevel": "Dark",
+        "notes": "Bold, Intense, Smoky",
         "kind": "blend"
       },
       {
@@ -3306,9 +3686,122 @@ export const FLORIDA_SHOPS: CoffeeShop[] = [
         "roastLevel": "Medium",
         "notes": "Caramel, Nutty, Buttery Toffee",
         "kind": "other"
+      },
+      {
+        "name": "Southern Pecan",
+        "notes": "Buttery, Rich, Fresh-Roasted Pecan",
+        "kind": "other"
       }
     ],
     "offers": "Sells whole-bean bags and nitro cold brew online, supplies wholesale coffee to Charleston-area restaurants and cafes, and runs an on-site cafe at its North Charleston roastery.",
     "tagline": "Small-batch coffee roasted in Charleston since 1994"
+  },
+  {
+    "name": "Knowledge Perk Coffee Company",
+    "city": "Rock Hill, SC",
+    "region": "sc",
+    "website": "https://knowledgeperk.com",
+    "summary": "Small-batch roaster born in Rock Hill's Knowledge Park district, now grown to a flagship cafe on White Street plus locations in Fort Mill, Columbia and across the Carolinas, with a new cafe/drive-thru underway in York. Known for community and university collaboration blends (Wofford, App State, Coastal Carolina) alongside its signature roasts.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "RedBud House Blend",
+        "roastLevel": "medium",
+        "notes": "milk chocolate, honey butter, and cherry",
+        "origin": "Honduras, Brazil",
+        "kind": "blend"
+      },
+      {
+        "name": "IPO",
+        "roastLevel": "medium",
+        "notes": "caramel, chocolate, and blueberry",
+        "origin": "Costa Rica, Honduras, Ethiopia",
+        "kind": "blend"
+      },
+      {
+        "name": "Accelerate",
+        "roastLevel": "light/medium",
+        "notes": "fruity, sweet, and bright",
+        "origin": "Rwanda, Ethiopia, Honduras",
+        "kind": "blend"
+      },
+      {
+        "name": "Honduras",
+        "roastLevel": "dark",
+        "notes": "orange, hazelnut, and smoky",
+        "origin": "Honduras",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Bold & Gold",
+        "roastLevel": "medium",
+        "notes": "peanut butter, raisins, and dark chocolate",
+        "kind": "blend"
+      },
+      {
+        "name": "ChristmasVille Coffee",
+        "roastLevel": "medium/dark",
+        "notes": "cherry pie, cinnamon, and cacao",
+        "origin": "Tanzania, Costa Rica, Brazil",
+        "kind": "blend"
+      }
+    ],
+    "offers": "Whole-bean bags sold through its online shop, multiple cafe locations with online ordering, and collaboration/fundraiser blends where a share of sales supports partner organizations.",
+    "tagline": "Ethically sourced from producers around the world and roasted locally here in the Carolinas"
+  },
+  {
+    "name": "Leopard Forest Coffee Company",
+    "city": "Travelers Rest, SC",
+    "region": "sc",
+    "website": "https://leopardforest.com",
+    "summary": "Specialty coffee roastery and cafe on N Poinsett Highway in Travelers Rest, outside Greenville, with roots going back to 2004 on Main Street. Roasts on site, with a lineup spanning estate single origins (Tanzania peaberry, Tarrazú naturals, Colombian honey-process lots) and named house blends.",
+    "roastsOwn": true,
+    "beans": [
+      {
+        "name": "Farmhouse Roast",
+        "roastLevel": "medium",
+        "notes": "Medium & balanced, with a refreshing acidity and juicy body and a creamy sugar sweetness",
+        "origin": "2/3 Guatemala Finca Santa Margarita, 1/3 Kenya Kiambu Ibonia Estate",
+        "kind": "blend"
+      },
+      {
+        "name": "Highland Mist",
+        "notes": "silky with notes of burgundy and brown sugar cane with a hint of berry",
+        "origin": "Brazil Cerrado (natural), Ethiopia Beloya (washed), Costa Rica Tarrazú (natural)",
+        "kind": "blend"
+      },
+      {
+        "name": "Total Eclipse",
+        "notes": "mild acidity and smoky with a dark chocolate sweetness",
+        "origin": "2/3 Indonesia Sumatra Mandheling, 1/3 Brazil Cerrado (natural)",
+        "kind": "blend"
+      },
+      {
+        "name": "Costa Rica Tarrazú Tirra Estate Natural",
+        "notes": "tangerine, vanilla, sweet tart, strawberry and sparkling lemonade",
+        "origin": "San Marcos, Tarrazú, Costa Rica (natural process)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Tanzania Kilimanjaro Estate Peaberry",
+        "notes": "cinnamon, milk chocolate, and stone fruit",
+        "origin": "southern slopes of Mt. Kilimanjaro, Tanzania (washed)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Andrés Cardona Luna Azul",
+        "notes": "raspberry, blueberry, and chocolate",
+        "origin": "Santa Bárbara, Antioquia, Colombia (black honey process)",
+        "kind": "single-origin"
+      },
+      {
+        "name": "Colombia Viejo Caldas EA Decaffeinated",
+        "notes": "dark chocolate, caramel, and roasted almond, with a citrus finish and medium acidity",
+        "origin": "Viejo Caldas, Colombia",
+        "kind": "decaf"
+      }
+    ],
+    "offers": "Cafe open seven days a week plus whole-bean and pre-ground bags of house blends and single origins sold from its online shop.",
+    "tagline": "A specialty coffee roastery and café located on N Poinsett Highway in Travelers Rest, South Carolina"
   }
 ];
